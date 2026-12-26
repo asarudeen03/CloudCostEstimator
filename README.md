@@ -1,3 +1,8 @@
+### Live Web Dashboard
+**[Open CloudResource Cost Estimator (Live Demo)](YOUR_VERCEL_LINK_HERE)**
+
+Interactive FinOps dashboard built with React, Vite, Tailwind CSS, and Recharts supporting multi-cloud comparison (AWS, Azure, GCP), real-time USD/INR conversion, and `localStorage` persistence.
+
 # ☁️ CloudResource Cost Estimator
 
 A Java console-based application designed to calculate and model estimated monthly infrastructure costs for cloud compute instances and storage capacity. Built using core Java, JDBC, an embedded H2 SQL database, and structured with the Data Access Object (DAO) design pattern.
