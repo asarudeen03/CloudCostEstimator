@@ -1,5 +1,5 @@
 ### Live Web Dashboard
-**[Open CloudResource Cost Estimator (Live Demo)](YOUR_VERCEL_LINK_HERE)**
+**[Open CloudResource Cost Estimator (Live Demo)](https://cloud-cost-estimator-iota.vercel.app/))**
 
 Interactive FinOps dashboard built with React, Vite, Tailwind CSS, and Recharts supporting multi-cloud comparison (AWS, Azure, GCP), real-time USD/INR conversion, and `localStorage` persistence.
 
